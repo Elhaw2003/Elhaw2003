@@ -26,43 +26,77 @@ I focus on writing clean, maintainable code and building applications with solid
 
 ## 🛠️ Technical Skills
 
-### Languages & Frameworks
+### 💻 Programming Languages
+
 <p>
-  <img src="https://skillicons.dev/icons?i=dart,flutter" />
+  <img src="https://skillicons.dev/icons?i=dart,cpp,cs,java,html,css" />
 </p>
 
-### State Management & Architecture
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter" />
-  <img src="https://img.shields.io/badge/BLoC-0085CA?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Cubit-0085CA?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Clean%20Architecture-333333?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MVVM-6A5ACD?style=for-the-badge" />
-</p>
+### 📱 Framework & Mobile Development
 
-### Backend & Database
-<p>
-  <img src="https://skillicons.dev/icons?i=firebase,sqlite" />
-  <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Dio-0175C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Hive-FFB300?style=for-the-badge" />
-</p>
+- Flutter & Dart
+- Responsive & Adaptive Layouts
+- Localization & Internationalization
+- Custom Animations
 
-### Tools & Workflow
+### 🔄 State Management
+
+- BLoC
+- Cubit
+- Provider
+
+### 🏗️ Architecture & Software Engineering
+
+- Clean Architecture
+- MVVM
+- Object-Oriented Programming (OOP)
+- SOLID Principles
+- Design Patterns
+
+### 🌐 Backend & Data
+
+- RESTful APIs
+- Firebase
+- Dio
+- Local Data Persistence
+
+### 💳 Payment Integration
+
+- Stripe
+- PayPal
+
+### 🧰 Development & Collaboration Tools
+
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,androidstudio" />
 </p>
+
+<p>
+  <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" />
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+</p>
+
+### 🤝 Soft Skills
+
+- Problem Solving
+- Communication
+- Teamwork & Collaboration
+- Research & Self-Learning
 
 ---
 
 ## 💼 Featured Projects
 
 ### 📍 SmartGuide
+
 A graduation project designed to connect tourists with tour guides and help users discover places.
 
 **Technologies:** Flutter, Dart, BLoC, REST APIs, Firebase, Clean Architecture.
 
 ### 🍔 EatYummy – Food Delivery Ecosystem
+
 A food delivery ecosystem consisting of three interconnected mobile applications:
 
 - **User App:** For browsing restaurants and placing orders.
